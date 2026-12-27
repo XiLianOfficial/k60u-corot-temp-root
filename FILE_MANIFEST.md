@@ -4,14 +4,14 @@ Per-file inventory for `k60u-corot-temp-root-v1.0.0`. Sizes are in bytes. `FILE_
 
 本发布包逐文件清单，大小单位为字节。`FILE_MANIFEST.md` 与根目录 `SHA256SUMS` 为生成文件，不在此表内；根目录 `SHA256SUMS` 覆盖本清单及其他所有列出文件。
 
-Total listed files: 45 / 共列出文件：45；total bytes / 总字节数：21679234
+Total listed files: 45 / 共列出文件：45；total bytes / 总字节数：21690021
 
 | Path | Bytes | Purpose (English) | 用途（中文） |
 | --- | ---: | --- | --- |
 | `LICENSE` | 18011 | GPL-2.0-only license text for this package | 本发布包的 GPL-2.0-only 许可证正文 |
-| `README.md` | 10990 | English overview, quick start, verification, limits and file guide | 英文总览、快速开始、验证、限制与文件说明 |
+| `README.md` | 21663 | Bilingual overview (Chinese first, then English), quick start, verification, limits and file guide | 中英双语总览（中文在前、英文在后）、快速开始、验证、限制与文件说明 |
 | `README.zh-CN.md` | 10580 | 中文总览、快速开始、验证、限制与文件说明 | 中文总览、快速开始、验证、限制与文件说明 |
-| `RELEASE_NOTES.md` | 8556 | GitHub Release body (English + 中文) | GitHub 发布页正文（中英双语） |
+| `RELEASE_NOTES.md` | 8670 | GitHub Release body (Chinese first, then English) | GitHub 发布页正文（中文在前、英文在后） |
 | `THIRD_PARTY_NOTICES.md` | 4339 | Component sources, versions and license mapping | 组件来源、版本与许可证对应关系 |
 | `bin/exp` | 177248 | Reference arm64 exploit binary built from the adapted source | 由适配后源码构建的 arm64 参考 exploit 可执行文件 |
 | `bin/ko-syms-5.15.197-corot.txt` | 8795 | Corot symbol table for ko_patch; pushed as ko-syms-5.15.178.txt on the device | ko_patch 使用的 corot 符号表；在设备上推送为 ko-syms-5.15.178.txt |
